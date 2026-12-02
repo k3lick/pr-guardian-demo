@@ -46,7 +46,7 @@ def checkout(items, discount_percent=0, tax_rate=0.075):
 def bulk_discount(total, item_count):
     """Return total with the bulk discount applied.
 
-    Orders of 10 or more items recieve 10% off. Smaller orders are
+    Orders of 10 or more items receive 10% off. Smaller orders are
     charged the full amount.
     """
     if item_count > 10:
